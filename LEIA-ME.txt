@@ -1,0 +1,21 @@
+SITE DA ÉTICA - COMO ABRIR NA APRESENTAÇÃO
+
+1. Descompactar o ficheiro ZIP (botão direito > "Extrair tudo").
+   NÃO abrir o index.html de dentro do ZIP: o vídeo e as imagens não aparecem.
+2. Abrir a pasta "site-da-etica" e fazer duplo clique em "index.html".
+   Funciona melhor no Google Chrome ou no Microsoft Edge.
+3. Não separar nem apagar ficheiros: o index.html, o vídeo (entrevista.mp4 e anexo-completo.mp4),
+   as imagens (poster.jpg, noticia.jpg e qr-jogo.jpg, qr-principal.jpg, poster2.jpg) e a pasta "lib" têm de ficar juntos.
+4. O site e o vídeo funcionam sem internet. PRECISAM de internet: os jogos (Genially: etapa 5 e anexo)
+   e o link "ler a notícia original" (etapa 3). Sem rede, o jogo mostra um aviso; usar o QR
+   code com o telemóvel ou ligar o computador à internet da sala.
+
+NA APRESENTAÇÃO
+- Teclas ← e → : mudam de etapa.
+- Espaço : liga e pára o vídeo (quando se está na etapa 2).
+- Botão ⛶ no vídeo : modo cinema (ecrã inteiro).
+- F11 : ecrã inteiro do navegador.
+- Testar tudo (incluindo o som) no computador da sala antes de começar.
+
+ANEXO
+- No fim do site (tecla ↓ ou menu "Anexos") está o Vídeo 2: a entrevista completa, para consulta da docente.
